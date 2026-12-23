@@ -16,6 +16,7 @@ function safeSetStorage(key, value) {
 
 function initWandaTheme() {
   const root = document.documentElement;
+  const storageKey = "tshrafne-theme-wanda";
   const palette = {
     dark: {
       "--bg-page": "#160409",
@@ -39,21 +40,23 @@ function initWandaTheme() {
     }
   };
 
-  mountThemeToggle(root, palette);
+  mountThemeToggle(root, palette, storageKey);
 }
 
-function mountThemeToggle(root, palette) {
+function mountThemeToggle(root, palette, storageKey) {
   const oldBar = document.getElementById("top-theme-bar");
   if (oldBar) oldBar.remove();
 
   const topBar = document.createElement("div");
   topBar.id = "top-theme-bar";
-  topBar.style.cssText = "position:fixed;top:12px;right:16px;z-index:99999;display:flex;align-items:center;";
+  topBar.style.cssText =
+    "position:fixed;top:12px;right:16px;z-index:99999;display:flex;align-items:center;";
 
   const toggleBtn = document.createElement("button");
   toggleBtn.id = "theme-toggle";
   toggleBtn.type = "button";
-  toggleBtn.style.cssText = "cursor:pointer;border-radius:999px;padding:8px 15px;font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,0.35);transition:transform 0.2s ease,background 0.3s ease,color 0.3s ease;";
+  toggleBtn.style.cssText =
+    "cursor:pointer;border-radius:999px;padding:8px 15px;font-family:'Space Grotesk',sans-serif;font-size:13px;font-weight:600;line-height:1;box-shadow:0 6px 18px rgba(0,0,0,0.35);transition:transform 0.2s ease,background 0.3s ease,color 0.3s ease;";
 
   toggleBtn.addEventListener("mouseenter", () => {
     toggleBtn.style.transform = "translateY(-1px) scale(1.03)";
@@ -69,20 +72,20 @@ function mountThemeToggle(root, palette) {
     const mode = theme === "light" ? "light" : "dark";
     const vars = palette[mode];
     root.setAttribute("data-theme", mode);
-    safeSetStorage("tshrafne-theme", mode);
+    safeSetStorage(storageKey, mode);
+
     Object.entries(vars).forEach(([k, v]) => root.style.setProperty(k, v));
+
     toggleBtn.style.backgroundColor = vars["--btn-bg"];
     toggleBtn.style.color = vars["--btn-text"];
     toggleBtn.style.border = `1px solid ${vars["--border-card"]}`;
-    document.body.style.backgroundColor = vars["--bg-page"];
-    document.body.style.color = vars["--text-main"];
-    document.body.style.transition = "background-color 0.35s ease, color 0.35s ease";
     toggleBtn.textContent = mode === "light" ? "🌙 Dark Mode" : "☀️ Light Mode";
   };
 
-  applyTheme(safeGetStorage("tshrafne-theme") || "dark");
+  applyTheme(safeGetStorage(storageKey) || "dark");
   toggleBtn.addEventListener("click", () => {
-    applyTheme(root.getAttribute("data-theme") === "light" ? "dark" : "light");
+    const next = root.getAttribute("data-theme") === "light" ? "dark" : "light";
+    applyTheme(next);
   });
 }
 
@@ -110,9 +113,7 @@ function initWandaStoryCard() {
     clone.removeAttribute("tabindex");
 
     const prompt = clone.querySelector(".story-preview");
-    if (prompt) {
-      prompt.remove();
-    }
+    if (prompt) prompt.remove();
 
     const fullStory = clone.querySelector(".story-full");
     if (fullStory) {
@@ -153,7 +154,7 @@ function initWandaStoryCard() {
       return;
     }
 
-    const card = event.target.closest(".story-card, .power-card");
+    const card = event.target.closest(".story-card");
     if (card && !event.target.closest(".expanded-mount")) {
       openStory(card);
     }
@@ -165,7 +166,7 @@ function initWandaStoryCard() {
       return;
     }
 
-    const focusedCard = event.target.closest(".story-card, .power-card");
+    const focusedCard = event.target.closest(".story-card");
     if (
       focusedCard &&
       !event.target.closest(".expanded-mount") &&
