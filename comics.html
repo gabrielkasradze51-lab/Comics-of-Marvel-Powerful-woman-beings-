@@ -1,1 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comics - L. Tshrafne</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="index.js" defer></script>
+</head>
+<body class="bg-black text-white p-3 font-black antialiased box-border m-0">
 
+  <div class="flex flex-col gap-3 mt-3">
+
+    <header class="header-container border-red flex justify-between items-center px-5 py-3 bg-[#ff0000] flex-wrap gap-3">
+      <div class="logo text-base font-black">L. Tshrafne</div>
+      <nav class="nav-menu flex gap-5 font-sans font-normal text-[13px] flex-wrap">
+        <a href="index.html" class="text-white no-underline">Home</a>
+        <a href="comics.html" class="active text-white no-underline">Comics</a>
+      </nav>
+    </header>
+
+    <main class="page-layout">
+      <section class="hero-card bg-red border-red">
+        <span class="subtext">Archive Index</span>
+        <h2>Comics Hub</h2>
+        <p>Standalone comic dossiers for the five archetypes. Click any card to expand its full issue note.</p>
+      </section>
+
+      <div id="comic-lore" class="card-grid bg-dark border-red p-[30px]">
+        <article class="power-card story-card" tabindex="0">
+          <div class="card-img-wrap">
+            <img src="https://i.pinimg.com/236x/74/d4/a4/74d4a47a95425641f241b04ece461c85.jpg" alt="The Scarlet Witch">
+          </div>
+          <span class="subtext">Comics of The Scarlet Witch</span>
+          <h2>The Scarlet Witch</h2>
+          <p class="story-preview">Chaos magic and probability hexes.</p>
+          <div class="story-full" hidden>
+            <p>Reality bends around longing and consequence—every hex rewrites the cost of keeping what was lost.</p>
+          </div>
+        </article>
+
+        <article class="power-card story-card" tabindex="0">
+          <div class="card-img-wrap">
+            <img src="https://i.pinimg.com/1200x/0a/3a/42/0a3a42309e4cbb8c2eebfa2af97a07de.jpg" alt="Agatha">
+          </div>
+          <span class="subtext">Comics of Agatha</span>
+          <h2>Agatha</h2>
+          <p class="story-preview">Coven lore, runes, and dark theater.</p>
+          <div class="story-full" hidden>
+            <p>Every bargain has a hidden clause; surviving the coven turns rivalry into long-game leverage.</p>
+          </div>
+        </article>
+
+        <article class="power-card story-card" tabindex="0">
+          <div class="card-img-wrap">
+            <img src="https://i.pinimg.com/1200x/49/27/81/492781720c9e3166fd9dcdb5e7c8c6cf.jpg" alt="Rio">
+          </div>
+          <span class="subtext">Comics of Rio</span>
+          <h2>Rio</h2>
+          <p class="story-preview">Verdant decay and threshold debts.</p>
+          <div class="story-full" hidden>
+            <p>She does not live on a mortal clock—a myth-creature, nothing and a thing at once, appearing only when the ledger calls.</p>
+          </div>
+        </article>
+
+        <article class="power-card story-card" tabindex="0">
+          <div class="card-img-wrap">
+            <img src="https://i.pinimg.com/736x/bc/3f/af/bc3faf5b82d602d89e27c3cf38ec1218.jpg" alt="Selene">
+          </div>
+          <span class="subtext">Comics of Selene</span>
+          <h2>Selene</h2>
+          <p class="story-preview">Nocturne court and bloodline dominion.</p>
+          <div class="story-full" hidden>
+            <p>Cold composure and centuries of blood feuds—night keeps its own crown regardless of who claims the dawn.</p>
+          </div>
+        </article>
+
+        <article class="power-card story-card" tabindex="0">
+          <div class="card-img-wrap">
+            <img src="https://i.pinimg.com/1200x/b6/0d/cf/b60dcfb946520139592556908fa4b55b.jpg" alt="The Phoenix">
+          </div>
+          <span class="subtext">Comics of The Phoenix</span>
+          <h2>The Phoenix</h2>
+          <p class="story-preview">Cosmic fire and rebirth.</p>
+          <div class="story-full" hidden>
+            <p>Total incineration gives way to renewal—an omega flame that answers chaos with sovereign heat.</p>
+          </div>
+        </article>
+      </div>
+    </main>
+
+  </div>
+</body>
+</html>
