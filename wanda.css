@@ -1,14 +1,25 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Arial Black', Arial, sans-serif;
-}
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial Black', Arial, sans-serif;
+  }
 
-body {
-  background-color: #090203;
-  color: #ffffff;
-  padding: 10px;
+  body {
+    background-color: #090203;
+    color: #ffffff;
+    padding: 10px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    transition: transform 0.3s ease;
+  }
 }
 
 .border-red {
@@ -39,20 +50,13 @@ body {
   color: #ff9aa9;
 }
 
-img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-  transition: transform 0.3s ease;
-}
-
 .panel:hover img,
 .hero-image-card:hover img,
 .story-author-img:hover img,
 .collection-main-img:hover img,
 .cover-item:hover img,
-.footer-art:hover img {
+.footer-art:hover img,
+.story-card:hover .card-img-wrap img {
   transform: scale(1.03);
 }
 
@@ -478,13 +482,32 @@ img {
 /* STORY CARD GRID & EXPANDED MODAL */
 .card-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 12px;
   width: 100%;
+  align-items: stretch;
+}
+
+.card-img-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 4px;
+  margin-bottom: 12px;
+}
+
+.card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .story-card {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
   background: linear-gradient(160deg, #24060e 0%, #140308 100%);
   border: 2px solid #dc143c;
   border-radius: 6px;
@@ -502,6 +525,7 @@ img {
   outline: none;
 }
 
+.story-card h2,
 .story-card h3 {
   font-size: 20px;
   color: #ffe4e8;
@@ -556,6 +580,7 @@ img {
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.75), 0 0 28px rgba(255, 30, 66, 0.35);
 }
 
+.expanded-mount .story-card h2,
 .expanded-mount .story-card h3 {
   font-size: 26px;
   color: #ffb3be;
@@ -608,10 +633,18 @@ img {
   box-shadow: 0 2px 0 #290007, 0 0 14px rgba(255, 30, 66, 0.5);
 }
 
+@media (max-width: 1100px) {
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 900px) {
+  .card-grid,
   .top-panels-grid,
   .hero-middle-grid,
   .collection-grid,
+  .collection-covers-grid,
   .contact-grid,
   .footer-grid,
   .accordion-item {
