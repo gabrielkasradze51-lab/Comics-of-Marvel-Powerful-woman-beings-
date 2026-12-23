@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L. Tshrafne - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="index.js" defer></script>
+</head>
+<body class="bg-black text-white p-3 font-black antialiased box-border m-0">
+
+  <div class="flex flex-col gap-3 mt-3">
+
+    <header class="header-container border-red flex justify-between items-center px-5 py-3 bg-[#ff0000] flex-wrap gap-3">
+      <div class="logo text-base font-black">L. Tshrafne</div>
+      <nav class="nav-menu flex gap-5 font-sans font-normal text-[13px] flex-wrap">
+        <a href="index.html" class="active text-white no-underline">Home</a>
+        <a href="wanda.html" class="text-white no-underline">Wanda Section</a>
+        <a href="rio.html" class="text-white no-underline">Rio Section</a>
+        <a href="agatha.html" class="text-white no-underline">Agatha Section</a>
+        <a href="selene.html" class="text-white no-underline">Selene Section</a>
+        <a href="jean.html" class="text-white no-underline">Jean Section</a>
+        <a href="#about" class="text-white no-underline">About</a>
+        <a href="#portfolio" class="text-white no-underline">Portfolio</a>
+        <a href="#contact" class="text-white no-underline">Contact</a>
+      </nav>
+    </header>
+
+    <main class="page-layout">
+
+      <section class="section-1">
+        <div class="top-panels-grid">
+          <div class="panel border-red">
+            <img src="https://i.pinimg.com/1200x/49/27/81/492781720c9e3166fd9dcdb5e7c8c6cf.jpg" alt="Panel 1">
+          </div>
+          <div class="panel border-red">
+            <img src="https://i.pinimg.com/236x/74/d4/a4/74d4a47a95425641f241b04ece461c85.jpg" alt="Panel 2">
+          </div>
+          <div class="panel border-red">
+            <img src="https://i.pinimg.com/1200x/b6/0d/cf/b60dcfb946520139592556908fa4b55b.jpg" alt="Panel 3">
+          </div>
+          <div class="panel border-red">
+            <img src="https://i.pinimg.com/1200x/0a/3a/42/0a3a42309e4cbb8c2eebfa2af97a07de.jpg" alt="Panel 4">
+          </div>
+        </div>
+
+        <div class="hero-middle-grid">
+          <div class="hero-card bg-red border-red">
+            <span class="subtext">Featured Release</span>
+            <h2>THE CHRONICLES</h2>
+            <p>Dive deep into the illustrated universe where dark cyberpunk aesthetics meet rich, character-driven storytelling.</p>
+            <a href="#comic-lore" class="btn-outline">Explore Comic Lore</a>
+          </div>
+          <div class="hero-image-card border-red">
+            <img src="https://i.pinimg.com/1200x/4d/12/16/4d12161461fbc91ec3eb16831ced5edd.jpg" alt="Hero Featured Artwork">
+          </div>
+        </div>
+
+        <!-- 5 Comic Lore Cards: Yin & Yang Anchors + 3 Middle Cards -->
+        <div id="comic-lore" class="card-grid bg-dark border-red p-[30px]">
+
+          <article class="power-card story-card card-yin" tabindex="0">
+            <div class="card-img-wrap">
+              <img src="https://i.pinimg.com/736x/cb/00/62/cb0062678e8fe01c66e9ca6527380667.jpg" alt="The Scarlet Witch">
+            </div>
+            <span class="subtext">Comics of The Scarlet Witch</span>
+            <h2>Wanda Maximoff</h2>
+            <p class="story-preview">Chaos magic, probability hexes, and reality-rewriting grief—the shadow half of the mirror.</p>
+            <div class="story-full" hidden>
+              <p>As the yin anchor of the showcase, The Scarlet Witch bends probability, memory, and reality itself through raw chaos magic. Her lore is shaped by longing, fracture, and the terrifying cost of rewriting what already happened.</p>
+              <p>Where cosmic order demands stillness, she brings rupture—turning grief into a nexus that refuses to stay quiet.</p>
+            </div>
+          </article>
+
+          <article class="power-card story-card card-minor" tabindex="0">
+            <div class="card-img-wrap">
+              <img src="https://i.pinimg.com/1200x/57/84/01/578401ea344c21a5009df92162923c8d.jpg" alt="Agatha">
+            </div>
+            <span class="subtext">Comics of Agatha Harkness</span>
+            <h2>Agatha</h2>
+            <p class="story-preview">Magic siphoning, forbidden runes, and centuries of theatrical cunning.</p>
+            <div class="story-full" hidden>
+              <p>Agatha treats occult history as a chessboard where every bargain has a hidden clause. Surviving her own coven forged a strategist who turns rivalry into leverage.</p>
+              <p>Her comic issues highlight sharp wit, siphoned power, and the dangerous thrill of knowing the oldest spells in the room.</p>
+            </div>
+          </article>
+
+          <article class="power-card story-card card-minor" tabindex="0">
+            <div class="card-img-wrap">
+              <img src="https://i.pinimg.com/736x/d7/23/99/d723992af930e499fe74fcadac927bad.jpg" alt="Rio">
+            </div>
+            <span class="subtext">Comics of Death</span>
+            <h2>Rio</h2>
+            <p class="story-preview">Verdant decay, soul reaping, and shadow travel across living ruins.</p>
+            <div class="story-full" hidden>
+              <p>Rio does not live in the way mortals count days; she is a myth-creature, an absence given teeth, neither strictly a person nor purely empty air—she is nothing and a thing at once.</p>
+              <p>She appears only when she needs to—when a threshold breaks, a debt matures, or a final breath runs out—and the moment the work is done, she unmakes herself back into the dark.</p>
+            </div>
+          </article>
+
+          <article class="power-card story-card card-minor" tabindex="0">
+            <div class="card-img-wrap">
+              <img src="https://i.pinimg.com/1200x/b7/cb/57/b7cb57f16d5914d368ce239bc3134233.jpg" alt="Selene">
+            </div>
+            <span class="subtext">Comics of Queen of Underworld</span>
+            <h2>Selene Gallio</h2>
+            <p class="story-preview">Ancient vampiric sovereign, shadow discipline, and eternal dominion.</p>
+            <div class="story-full" hidden>
+              <p>Selene anchors the gothic edge of the anthology—an aristocratic predator whose authority spans generations of blood feuds and nocturnal court politics.</p>
+              <p>Her lore pairs cold composure with lethal precision, reminding every rival that night keeps its own crown.</p>
+            </div>
+          </article>
+
+          <article class="power-card story-card card-yang" tabindex="0">
+            <div class="card-img-wrap">
+              <img src="https://i.pinimg.com/1200x/52/56/42/525642b5a5e50226079ece094413d428.jpg" alt="The Phoenix">
+            </div>
+            <span class="subtext">Comics of The Phoenix</span>
+            <h2>Jean Grey</h2>
+            <p class="story-preview">Omega telekinesis, astral fire, and cosmic rebirth—the yang half of the mirror.</p>
+            <div class="story-full" hidden>
+              <p>As the yang anchor opposite The Scarlet Witch, The Phoenix represents creation through total incineration—an omega force that burns away decay to forge new life across galaxies.</p>
+              <p>From Jean Grey's restraint to White Phoenix transcendence, it answers chaos with sovereign, unyielding flame.</p>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <section class="section-2">
+        <div id="about" class="story-block bg-dark border-red">
+          <div class="story-text">
+            <span class="subtext">Background Lore</span>
+            <h2>Origins of the Fracture</h2>
+            <p>L. Tshrafne curates comic lore, character studies, and visual archives across five signature archetypes. Click any card above to open its full issue dossier.</p>
+          </div>
+          <div class="story-author-img border-red">
+            <img src="https://i.pinimg.com/736x/bc/3f/af/bc3faf5b82d602d89e27c3cf38ec1218.jpg" alt="Author Icon">
+          </div>
+        </div>
+
+        <div id="portfolio" class="collection-header bg-red border-red">
+          <span class="subtext">Portfolio</span>
+          <h2>Gallery Collection</h2>
+        </div>
+
+        <div class="collection-grid">
+          <div class="collection-main-img border-red">
+            <img src="https://i.pinimg.com/1200x/9e/5d/f8/9e5df87b099be6c8c95589a6cb9679c1.jpg" alt="Main Collection Art">
+          </div>
+          <div class="collection-covers-grid border-red bg-dark">
+            <div class="cover-item"><img src="https://i.pinimg.com/1200x/4f/95/7e/4f957eadf75a21768c495438f242cd6b.jpg" alt="Cover 1"></div>
+            <div class="cover-item"><img src="https://i.pinimg.com/1200x/c1/ee/20/c1ee204a03ab862121db406c762532b0.jpg" alt="Cover 2"></div>
+            <div class="cover-item"><img src="https://i.pinimg.com/1200x/c0/1e/bf/c01ebf7365eecdb52380cc272e07775f.jpg" alt="Cover 3"></div>
+            <div class="cover-item"><img src="https://i.pinimg.com/1200x/2a/b4/1a/2ab41a80bd4725607a8edb82514dda7d.jpg" alt="Cover 4"></div>
+            <div class="cover-item"><img src="https://i.pinimg.com/1200x/31/1e/f4/311ef454cc29fef331f44945b3e1e3d5.jpg" alt="Cover 5"></div>
+            <div class="cover-item"><img src="https://i.pinimg.com/1200x/08/a5/20/08a520f521f2adcc806dbd7940d031f6.jpg" alt="Cover 6"></div>
+          </div>
+        </div>
+
+        <div class="accordion-block bg-red border-red">
+          <span class="subtext">Comic Gallery</span>
+          <h2>Explore Our Collection</h2>
+          <div class="accordion-list">
+            <div class="accordion-item">
+              <span class="acc-title">Vintage Comics</span>
+              <span class="acc-desc">Step back in time with curated issues across all five character threads.</span>
+            </div>
+            <div class="accordion-item">
+              <span class="acc-title">Rare Variants</span>
+              <span class="acc-desc">Spotlight covers and lore dossiers for The Scarlet Witch, Agatha, Rio, Selene, and The Phoenix.</span>
+            </div>
+            <div class="accordion-item">
+              <span class="acc-title">Key Issues Showcase</span>
+              <span class="acc-desc">Jump straight into each character's dedicated page from the top navigation.</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="contact" class="contact-grid">
+          <div class="contact-info bg-dark border-red">
+            <span class="subtext">Contact</span>
+            <h2>Reach Out to Us</h2>
+            <p>Have questions about the project or want to collaborate on comic design? Drop a message below.</p>
+          </div>
+          <div class="contact-form-container bg-dark border-red">
+            <form class="contact-form">
+              <div class="form-row">
+                <input type="text" placeholder="First Name *" required>
+                <input type="text" placeholder="Last Name *">
+              </div>
+              <input type="email" placeholder="Email *" required>
+              <textarea placeholder="Write a message..." rows="4"></textarea>
+              <button type="submit" class="btn-submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-title bg-dark border-red">
+        <h2>L. Tshrafne</h2>
+      </div>
+      <div class="footer-grid">
+        <div class="newsletter-block bg-dark border-red">
+          <span class="subtext">Stay Connected with Us</span>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter Your Email *" required>
+            <label class="checkbox-label">
+              <input type="checkbox"> I agree to terms and conditions
+            </label>
+            <button type="submit" class="btn-submit">Subscribe</button>
+          </form>
+        </div>
+        <div class="footer-info bg-dark border-red">
+          <p>123-456-7890</p>
+          <p>info@mysite.com</p>
+          <p>500 Terry Francine St, San Francisco, CA 94158</p>
+          <div class="footer-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Accessibility Statement</a>
+          </div>
+          <p class="copyright">© 2026 by L. Tshrafne.</p>
+        </div>
+        <div class="footer-art border-red">
+          <img src="https://i.pinimg.com/1200x/0b/40/01/0b4001f65a5336f34a75395a6bb526a6.jpg" alt="Footer Banner Art">
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
